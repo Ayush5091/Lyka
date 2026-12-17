@@ -4,6 +4,7 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
+
 import Button from "./Button";
 import { cn } from "@/lib/utils";
 
@@ -64,7 +65,7 @@ export default function Navigation() {
 
           {/* Desktop CTA */}
           <div className="hidden md:block">
-            <Button variant="primary">Get started</Button>
+            <Button variant="primary" onClick={() => window.location.assign("/agent")}>Open Lyka</Button>
           </div>
 
           {/* Mobile Menu Button */}
@@ -116,9 +117,9 @@ export default function Navigation() {
               <Button
                 variant="primary"
                 className="w-full justify-center py-4"
-                onClick={() => setIsOpen(false)}
+                onClick={() => window.location.assign("/agent")}
               >
-                Get started
+                Open Lyka
               </Button>
             </motion.div>
           </motion.div>
