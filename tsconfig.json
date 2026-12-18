@@ -31,10 +31,6 @@
     "**/*.mts"
   ],
   "exclude": [
-    "node_modules",
-    "get-*.ts",
-    "seed-*.ts",
-    "test-*.ts",
-    "src/legacy_backup/**/*"
+    "node_modules"
   ]
 }
